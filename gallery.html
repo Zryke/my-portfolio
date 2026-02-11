@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery - My Personal Website</title>
+
+    <!-- reperens ponts galing gugol kasi medyo kulang -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&family=Montserrat:wght@600&display=swap">
+
+    <!-- designs ng body para maganda, malupet saka maangaas -->
+    <style>
+        /* ===== sa body ===== */
+        body {
+            margin: 0;
+            font-family: 'Roboto', sans-serif;
+            background-color: #fff8e1;
+            color: #333;
+            text-align: center;
+        }
+
+       /* ===== sa header ===== */
+        header {
+            background-color: #f39c12;
+            color: white;
+            padding: 40px 20px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        header h1 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 2.5em;
+            margin: 0;
+        }
+
+        /* ===== sa navigation ===== */
+        nav {
+            background-color: #e67e22;
+            padding: 15px 0;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 20px;
+            font-weight: 600;
+            font-size: 1.1em;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: yellow;
+        }
+
+        /* ===== pictures para sa gallery ===== */
+        h2 {
+            font-family: 'Montserrat', sans-serif;
+            color: #f39c12;
+            margin-top: 30px;
+            margin-bottom: 20px;
+        }
+
+        .gallery {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 25px;
+            padding: 0 20px 40px 20px;
+        }
+
+        .gallery img {
+            width: 250px;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 15px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .gallery img:hover {
+            transform: scale(1.05);
+            box-shadow: 0 8px 16px rgba(0,0,0,0.3);
+        }
+
+       /* === sa footer === */
+        footer {
+            background-color: #f39c12;
+            color: white;
+            padding: 20px;
+            text-align: center;
+            margin-top: 40px;
+            font-size: 0.95em;
+        }
+
+        /* ===== responsiveness ===== */
+        @media (max-width: 600px) {
+            .gallery img {
+                width: 80%;
+                height: auto;
+            }
+
+            nav a {
+                margin: 0 10px;
+                font-size: 1em;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- header part na mayroong texts -->
+    <header>
+        <h1>My Gallery</h1>
+    </header>
+
+    <!-- nav part -->
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="gallery.html">Gallery</a>
+    </nav>
+
+    <!-- ===== pictures ===== -->
+    <h2>My Interests and Activities</h2>
+    <div class="gallery">
+        <img src="500233761_1773611436872090_9005538881272995134_n.jpg">
+        <img src="67190051_331763931110491_3879902670126841856_n.jpg">
+        <img src="490868854_1740271776872723_6130938743566675729_n.jpg">
+    </div>
+
+    <!-- ===== footer para sa last part ===== -->
+    <footer>
+        &copy; 2026 Cyrus P. Taclan
+    </footer>
+
+</body>
+</html>
